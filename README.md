@@ -56,5 +56,5 @@ minimap, screens).
 - `main.ts` — the hand-in program: copies `game/` and `screenshots/` to
 `/output` and writes `/output/dossier.json`.
 
-Built for make.fun's **"Make the best space exploration game"** bounty
+Built for make.fun's **“Make the best space exploration game”** bounty
 ($175 pool). MIT licensed.
